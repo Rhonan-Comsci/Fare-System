@@ -1,6 +1,6 @@
 # CS3 Pair Assessment: Fare System
-# Authors: (write your full names here)
-# Section: (write your section here)
+# Authors: (Rhonan Zeus C. Batalon)
+# Section: (9-Potassium)
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
     def __init__(self, plate_number, capacity):

@@ -28,4 +28,23 @@ class Vehicle(ABC):
 
 # ===== Jeepney class (Developer A) =====
 # ===== Tricycle class (Developer B) =====
+class Tricycle(Vehicle):
+    def __init__(self, plate_number, capacity, area_served):
+        super().__init__(plate_number, capacity)
+        self.__area_served = area_served
+
+    def get_area_served(self):
+        return self.__area_served
+
+    def set_area_served(self, area_served):
+        self.__area_served = area_served
+
+    def compute_fare(self, distance_km):
+        if distance_km <= 2:
+            return 10.00
+        else:
+            return 10.00 + ((distance_km - 2) * 2.50)
+
+    def describe(self):
+        return (f"Vehicle Type: Tricycle  {self.get_plate_number()} | Area Served: {self.get_area_served()} | Seats: {self.get_capacity()} ")
 # ===== Test code (Part 6 only) =====
